@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Premium Men's Clothing</title>
+    <meta name="description" content="Discover premium men's fashion and luxury clothing.">
+    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        background: '#050505',
+                        surface: '#111111',
+                        accent: '#d4af37',
+                        'accent-hover': '#b5952f',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-neutral-900 via-background to-background text-white antialiased overflow-x-hidden min-h-screen">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 pt-5 px-5">
+        <div class="mx-auto max-w-7xl">
+            <div class="flex justify-between items-center bg-[#111]/70 backdrop-blur-xl border border-white/10 rounded-full px-8 py-4 shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
+                <!-- Logo -->
+                <div class="text-2xl font-extrabold tracking-[4px] bg-gradient-to-r from-white to-accent text-transparent bg-clip-text">
+                    AURA.
+                </div>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex gap-1 bg-black/40 p-1.5 rounded-full">
+                    <a href="#home" class="px-6 py-2.5 text-xs font-bold uppercase tracking-[0.15em] text-neutral-400 hover:text-white hover:bg-white/10 rounded-full transition-all">Home</a>
+                    <a href="#shop" class="px-6 py-2.5 text-xs font-bold uppercase tracking-[0.15em] text-neutral-400 hover:text-white hover:bg-white/10 rounded-full transition-all">Collection</a>
+                    <a href="#about" class="px-6 py-2.5 text-xs font-bold uppercase tracking-[0.15em] text-neutral-400 hover:text-white hover:bg-white/10 rounded-full transition-all">About</a>
+                    <a href="#contact" class="px-6 py-2.5 text-xs font-bold uppercase tracking-[0.15em] text-neutral-400 hover:text-white hover:bg-white/10 rounded-full transition-all">Contact</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="flex items-center gap-6">
+                    <div class="relative cursor-pointer text-xl hover:text-accent transition-colors" onclick="openCart()">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count absolute -top-2 -right-2 bg-accent text-black text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full shadow-[0_0_10px_rgba(212,175,55,0.5)]">0</span>
+                    </div>
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" class="md:hidden text-white hover:text-accent focus:outline-none transition-colors">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Dropdown -->
+        <div id="mobile-menu" class="md:hidden absolute top-24 left-5 right-5 bg-surface/95 backdrop-blur-xl border border-neutral-800 rounded-2xl shadow-2xl overflow-hidden transition-all duration-300 opacity-0 pointer-events-none -translate-y-4">
+            <div class="flex flex-col p-4 gap-2">
+                <a href="#home" class="py-4 px-5 text-neutral-300 hover:text-white hover:bg-white/5 rounded-xl text-sm font-bold uppercase tracking-[0.15em] transition-all">Home</a>
+                <a href="#shop" class="py-4 px-5 text-neutral-300 hover:text-white hover:bg-white/5 rounded-xl text-sm font-bold uppercase tracking-[0.15em] transition-all">Collection</a>
+                <a href="#about" class="py-4 px-5 text-neutral-300 hover:text-white hover:bg-white/5 rounded-xl text-sm font-bold uppercase tracking-[0.15em] transition-all">About</a>
+                <a href="#contact" class="py-4 px-5 text-neutral-300 hover:text-white hover:bg-white/5 rounded-xl text-sm font-bold uppercase tracking-[0.15em] transition-all">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Full-Width Hero Section -->
+        <section id="home" class="min-h-screen relative flex items-center justify-center pt-20 px-5 overflow-hidden">
+            <!-- Background Image with Overlay -->
+            <div class="absolute inset-0 w-full h-full">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Premium fashion background" class="w-full h-full object-cover object-top filter brightness-75">
+                <div class="absolute inset-0 bg-gradient-to-t from-background via-black/50 to-black/30"></div>
+                <div class="absolute inset-0 bg-black/40 mix-blend-multiply"></div>
+            </div>
+            
+            <div class="relative z-10 max-w-5xl mx-auto w-full text-center fade-in-up mt-16">
+                <div class="inline-block px-6 py-2 bg-black/50 backdrop-blur-md border border-white/20 text-white rounded-full text-xs font-bold uppercase tracking-[0.2em] mb-8 shadow-2xl">New Collection 2026</div>
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-tight mb-8 tracking-tight text-white drop-shadow-2xl">ELEVATE <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-accent via-[#e5c158] to-white">YOUR PRESENCE</span></h1>
+                <p class="text-lg md:text-2xl text-neutral-200 mb-12 font-light max-w-2xl mx-auto leading-relaxed drop-shadow-lg">Discover the epitome of minimalist luxury. Precision tailoring and premium fabrics for the discerning gentleman.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                    <a href="#shop" class="w-full sm:w-auto px-12 py-5 bg-accent text-black font-bold uppercase tracking-[0.15em] rounded text-sm hover:bg-white hover:-translate-y-1 hover:shadow-[0_15px_40px_rgba(212,175,55,0.5)] transition-all duration-300">Shop Now</a>
+                    <a href="#about" class="w-full sm:w-auto px-12 py-5 bg-black/40 backdrop-blur-md border border-white/20 text-white font-bold uppercase tracking-[0.15em] rounded text-sm hover:bg-white hover:text-black hover:border-white transition-all duration-300">Explore Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Banner -->
+        <div class="flex flex-wrap justify-around items-center px-5 py-12 border-y border-white/5 bg-black/40 gap-8 backdrop-blur-sm relative z-20">
+            <span class="text-2xl font-extrabold text-neutral-600 tracking-[0.2em] uppercase transition-all duration-500 cursor-default hover:text-white hover:scale-110">GQ</span>
+            <span class="text-2xl font-extrabold text-neutral-600 tracking-[0.2em] uppercase transition-all duration-500 cursor-default hover:text-white hover:scale-110">VOGUE</span>
+            <span class="text-2xl font-extrabold text-neutral-600 tracking-[0.2em] uppercase transition-all duration-500 cursor-default hover:text-white hover:scale-110">Esquire</span>
+            <span class="text-2xl font-extrabold text-neutral-600 tracking-[0.2em] uppercase transition-all duration-500 cursor-default hover:text-white hover:scale-110">HYPEBEAST</span>
+        </div>
+
+        <!-- Shop Section -->
+        <section id="shop" class="py-32 px-5 max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-5xl font-extrabold uppercase tracking-[0.2em]">New Arrivals</h2>
+                <div class="h-1 w-20 bg-accent mx-auto mt-6 rounded-full"></div>
+            </div>
+            <!-- Products Grid injected here -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10" id="product-grid">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-32 px-5 bg-black/30 border-y border-white/5 backdrop-blur-sm">
+            <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-20">
+                <div class="flex-1 w-full">
+                    <h2 class="text-3xl md:text-5xl font-extrabold uppercase tracking-[0.2em] mb-6">THE AURA STORY</h2>
+                    <div class="h-1 w-20 bg-accent mb-10 rounded-full"></div>
+                    <p class="text-neutral-400 text-lg leading-relaxed mb-8 font-light">Founded on the principles of timeless design and uncompromising quality, AURA brings minimalist luxury to the forefront of men's fashion. We source only the finest materials globally to craft garments that look exceptional and endure.</p>
+                    <p class="text-neutral-400 text-lg leading-relaxed mb-12 font-light">Every piece in our collection is a testament to our dedication to craftsmanship, fitting seamlessly into the lifestyle of the modern gentleman.</p>
+                    <a href="#shop" class="inline-block px-10 py-5 bg-transparent border border-neutral-600 text-white font-bold uppercase tracking-[0.15em] rounded text-xs hover:bg-white hover:text-black transition-all duration-300">Discover the Process</a>
+                </div>
+                <div class="flex-1 w-full relative">
+                    <div class="absolute -inset-4 bg-accent/10 blur-3xl rounded-full -z-10"></div>
+                    <img src="assets/hero_banner.png" alt="Aura atelier" class="w-full aspect-square object-cover rounded-xl shadow-2xl border border-white/5">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-32 px-5 max-w-4xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-5xl font-extrabold uppercase tracking-[0.2em]">Contact Us</h2>
+                <div class="h-1 w-20 bg-accent mx-auto mt-6 rounded-full"></div>
+                <p class="text-neutral-400 mt-8 text-lg font-light">Have questions about our products, orders, or styling? We're here to help.</p>
+            </div>
+            
+            <form class="space-y-10 bg-[#0a0a0a] p-10 md:p-16 rounded-2xl border border-white/5 shadow-2xl relative overflow-hidden">
+                <!-- Decorative element -->
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-accent to-transparent opacity-50"></div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <div class="space-y-3 relative group">
+                        <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">First Name</label>
+                        <input type="text" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                    </div>
+                    <div class="space-y-3 relative group">
+                        <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Last Name</label>
+                        <input type="text" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                    </div>
+                </div>
+                <div class="space-y-3 relative group">
+                    <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Email Address</label>
+                    <input type="email" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                </div>
+                <div class="space-y-3 relative group">
+                    <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Message</label>
+                    <textarea rows="4" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors resize-none text-lg" required></textarea>
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="w-full py-5 bg-accent text-black font-bold uppercase tracking-[0.15em] rounded text-sm hover:bg-accent-hover hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] transition-all duration-300">Send Message</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black pt-24 pb-12 px-5 border-t border-white/5">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
+            <div>
+                <div class="text-3xl font-extrabold tracking-[4px] text-white mb-8 bg-gradient-to-r from-white to-neutral-500 text-transparent bg-clip-text">AURA.</div>
+                <p class="text-neutral-400 text-sm leading-loose font-light">Elevating everyday essentials into modern luxury. Designed for the discerning man who values quality above all.</p>
+            </div>
+            <div>
+                <h3 class="text-white font-bold uppercase tracking-[0.15em] text-sm mb-8">Shop</h3>
+                <ul class="space-y-5">
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">New Arrivals</a></li>
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">Outerwear</a></li>
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">Shirts & Knits</a></li>
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">Trousers</a></li>
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">Accessories</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold uppercase tracking-[0.15em] text-sm mb-8">Support</h3>
+                <ul class="space-y-5">
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">FAQ</a></li>
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">Shipping & Returns</a></li>
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">Track Order</a></li>
+                    <li><a href="#" class="text-neutral-400 hover:text-accent hover:translate-x-2 transition-all block text-sm">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold uppercase tracking-[0.15em] text-sm mb-8">Newsletter</h3>
+                <p class="text-neutral-400 text-sm mb-6 font-light leading-relaxed">Subscribe to receive updates, access to exclusive deals, and more.</p>
+                <form class="flex flex-col gap-4">
+                    <input type="email" placeholder="Your email address" class="w-full bg-surface border border-neutral-800 rounded px-5 py-4 text-white focus:outline-none focus:border-accent transition-colors text-sm" required>
+                    <button type="submit" class="w-full py-4 bg-white text-black font-bold uppercase tracking-[0.15em] rounded text-xs hover:bg-neutral-200 transition-colors">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between pt-10 border-t border-white/5">
+            <p class="text-neutral-500 text-sm mb-6 md:mb-0 font-light">&copy; 2026 AURA Clothing. All rights reserved.</p>
+            <div class="flex gap-8">
+                <a href="#" class="text-neutral-500 hover:text-white hover:-translate-y-1 transition-all"><i class="fab fa-instagram text-2xl"></i></a>
+                <a href="#" class="text-neutral-500 hover:text-white hover:-translate-y-1 transition-all"><i class="fab fa-twitter text-2xl"></i></a>
+                <a href="#" class="text-neutral-500 hover:text-white hover:-translate-y-1 transition-all"><i class="fab fa-pinterest text-2xl"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay & Sidebar -->
+    <div id="cart-overlay" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-[90] opacity-0 pointer-events-none transition-opacity duration-500" onclick="closeCart()"></div>
+    
+    <div id="cart-sidebar" class="fixed top-0 right-0 w-full sm:w-[450px] h-full bg-[#0a0a0a] z-[100] transform translate-x-full transition-transform duration-500 ease-[cubic-bezier(0.77,0,0.175,1)] border-l border-white/5 flex flex-col shadow-[-20px_0_50px_rgba(0,0,0,0.7)]">
+        <!-- Header -->
+        <div class="flex justify-between items-center p-8 border-b border-white/5 bg-[#111]">
+            <h2 class="text-2xl font-extrabold tracking-[0.1em] uppercase">Your Cart <span class="text-accent text-lg">(<span class="cart-count">0</span>)</span></h2>
+            <button onclick="closeCart()" class="text-neutral-400 hover:text-accent hover:rotate-90 transition-all duration-300 p-2">
+                <i class="fas fa-times text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Items Container -->
+        <div id="cart-items" class="flex-1 overflow-y-auto p-8 cart-scroll">
+            <!-- Dynamically injected -->
+        </div>
+        
+        <!-- Footer -->
+        <div class="p-8 bg-[#111] border-t border-white/5">
+            <div class="flex justify-between items-center mb-8 text-xl font-bold">
+                <span class="uppercase tracking-widest text-sm">Total:</span>
+                <span id="cart-total-price" class="text-accent text-2xl">$0.00</span>
+            </div>
+            <button onclick="openCheckout()" class="w-full py-5 bg-accent text-black font-bold uppercase tracking-[0.2em] text-sm hover:bg-white hover:shadow-[0_0_20px_rgba(212,175,55,0.4)] transition-all duration-300 rounded">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[110] opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center px-5 py-10">
+        <div class="bg-surface border border-neutral-800 rounded-2xl w-full max-w-5xl max-h-[90vh] overflow-hidden flex flex-col md:flex-row shadow-[0_0_50px_rgba(0,0,0,0.8)] transform scale-95 transition-transform duration-300" id="checkout-container">
+            
+            <!-- Order Summary Sidebar -->
+            <div class="w-full md:w-2/5 bg-[#0a0a0a] p-8 md:p-10 border-b md:border-b-0 md:border-r border-neutral-800 flex flex-col h-full">
+                <h3 class="text-xl font-bold uppercase tracking-widest mb-8 text-white">Order Summary</h3>
+                <div id="checkout-items" class="flex-1 overflow-y-auto cart-scroll space-y-6 mb-8 pr-2">
+                    <!-- Items injected here -->
+                </div>
+                <div class="border-t border-neutral-800 pt-8 mt-auto">
+                    <div class="flex justify-between items-center text-lg font-bold">
+                        <span class="uppercase tracking-widest text-neutral-400 text-xs">Total To Pay</span>
+                        <span id="checkout-total" class="text-accent text-3xl">$0.00</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Checkout Form -->
+            <div class="w-full md:w-3/5 p-8 md:p-12 relative overflow-y-auto cart-scroll">
+                <button onclick="closeCheckout()" class="absolute top-6 right-6 text-neutral-500 hover:text-white transition-colors p-2">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+                <h3 class="text-2xl font-bold uppercase tracking-widest mb-10 text-white mt-4 md:mt-0">Shipping Details</h3>
+                
+                <form id="checkout-form" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="space-y-2 relative group">
+                            <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Full Name</label>
+                            <input type="text" id="checkout-name" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                        </div>
+                        <div class="space-y-2 relative group">
+                            <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Email Address</label>
+                            <input type="email" id="checkout-email" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                        </div>
+                    </div>
+                    <div class="space-y-2 relative group">
+                        <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Phone Number</label>
+                        <input type="tel" id="checkout-phone" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                    </div>
+                    <div class="space-y-2 relative group">
+                        <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Delivery Address</label>
+                        <input type="text" id="checkout-address" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="space-y-2 relative group">
+                            <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">City</label>
+                            <input type="text" id="checkout-city" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                        </div>
+                        <div class="space-y-2 relative group">
+                            <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Postal Code</label>
+                            <input type="text" id="checkout-postal" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" required>
+                        </div>
+                    </div>
+                    <div class="space-y-2 relative group">
+                        <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Order Notes (Optional)</label>
+                        <textarea id="checkout-notes" rows="2" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors resize-none text-lg"></textarea>
+                    </div>
+                    
+                    <div class="pt-6 mt-6 border-t border-neutral-800">
+                        <h4 class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] mb-4">Payment Method</h4>
+                        <div class="space-y-4">
+                            <label id="label-cod" class="flex items-center gap-4 p-5 border border-accent/50 rounded-lg bg-accent/5 cursor-pointer hover:bg-accent/10 transition-all">
+                                <input type="radio" name="payment" value="cod" checked class="text-accent focus:ring-accent bg-black border-neutral-600 w-5 h-5" onchange="togglePaymentDetails()">
+                                <span class="text-white font-semibold tracking-wide">Cash on Delivery (COD)</span>
+                            </label>
+                            
+                            <label id="label-card" class="flex items-center gap-4 p-5 border border-neutral-800 rounded-lg bg-transparent cursor-pointer hover:border-neutral-600 transition-all">
+                                <input type="radio" name="payment" value="card" class="text-accent focus:ring-accent bg-black border-neutral-600 w-5 h-5" onchange="togglePaymentDetails()">
+                                <div class="flex flex-1 justify-between items-center">
+                                    <span class="text-white font-semibold tracking-wide">Credit / Debit Card</span>
+                                    <div class="flex gap-2 text-neutral-500 text-xl">
+                                        <i class="fab fa-cc-visa"></i>
+                                        <i class="fab fa-cc-mastercard"></i>
+                                        <i class="fab fa-cc-amex"></i>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                        
+                        <!-- Card Details Section (Hidden by Default) -->
+                        <div id="card-details" class="hidden mt-6 space-y-6 bg-[#0a0a0a] p-6 rounded-lg border border-neutral-800 fade-in-up" style="animation-duration: 0.3s">
+                            <div class="space-y-2 relative group">
+                                <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Card Number</label>
+                                <input type="text" id="card-number" placeholder="0000 0000 0000 0000" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" maxlength="19">
+                            </div>
+                            <div class="grid grid-cols-2 gap-6">
+                                <div class="space-y-2 relative group">
+                                    <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">Expiry Date</label>
+                                    <input type="text" id="card-expiry" placeholder="MM/YY" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" maxlength="5">
+                                </div>
+                                <div class="space-y-2 relative group">
+                                    <label class="text-xs font-bold text-neutral-500 uppercase tracking-[0.15em] transition-colors group-focus-within:text-accent">CVV</label>
+                                    <input type="text" id="card-cvv" placeholder="123" class="w-full bg-transparent border-0 border-b-2 border-neutral-800 px-0 py-2 text-white focus:outline-none focus:ring-0 focus:border-accent transition-colors text-lg" maxlength="4">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="w-full py-5 bg-accent text-black font-bold uppercase tracking-[0.2em] rounded text-sm hover:bg-white transition-all mt-6 shadow-[0_0_20px_rgba(212,175,55,0.3)] mb-4">Proceed</button>
+                </form>
+            </div>
+        </div>
+        
+        <!-- Success Message -->
+        <div id="checkout-success" class="hidden bg-surface border border-accent/30 rounded-2xl p-12 max-w-lg w-full text-center shadow-[0_0_50px_rgba(212,175,55,0.15)] transform scale-95 transition-transform duration-300 relative z-[120]">
+            <div class="w-24 h-24 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-8 text-accent text-5xl">
+                <i class="fas fa-check"></i>
+            </div>
+            <h3 class="text-3xl font-extrabold uppercase tracking-[0.15em] text-white mb-4">Order Confirmed</h3>
+            <p class="text-neutral-400 mb-10 leading-relaxed text-lg">Thank you! Your order has been placed successfully.</p>
+            <button onclick="finishCheckout()" class="px-10 py-5 bg-transparent border border-neutral-600 text-white font-bold uppercase tracking-[0.15em] rounded text-xs hover:bg-white hover:text-black hover:border-white transition-all w-full">Return to Store</button>
+        </div>
+    </div>
+
+    <script src="script.js?v=3"></script>
+</body>
+</html>
